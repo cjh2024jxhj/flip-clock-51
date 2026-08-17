@@ -1,0 +1,14 @@
+# Keil C51 build artifacts
+Objects/
+Listings/
+*.uvguix.*
+*.uvopt
+*.bak
+*.hex
+*.uvproj
+*.uvopt.bak
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
